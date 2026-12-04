@@ -2020,7 +2020,7 @@ a:visited {
 .social-stories-container {
   width: 100%;
   margin-top: 0;
-  padding: 95px 150px 20px 30px;
+  padding: 0 150px 20px 30px;
   box-sizing: border-box;
 }
 
@@ -2371,7 +2371,7 @@ a:visited {
   }
 
   .social-stories-container {
-    padding: 85px 20px 20px;
+    padding: 0 20px 20px;
     margin-top: 0;
   }
 
