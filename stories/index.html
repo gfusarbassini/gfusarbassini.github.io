@@ -29,79 +29,12 @@
         </div>
     </div>
 
-    <!-- SECTION 1: FILMS & DOCS (MAIN PLAYER & SIDEBAR) -->
-    <div class="mograph-container" id="films">
-        <!-- Main Player -->
-        <div class="mograph-main initial-hidden">
-            <div class="main-player-wrapper">
-                <div class="hover-video">
-                    <iframe id="main-video-frame" src="https://www.youtube.com/embed/ExDcXOzvRME"
-                        allowfullscreen></iframe>
-                </div>
-            </div>
-            <div class="main-video-info">
-                <h2 id="main-video-title" class="mograph-title">PALAZZO TASCA DE LEVA</h2>
-                <p id="main-video-desc" class="mograph-desc">Real Estate</p>
-            </div>
-        </div>
-
-        <!-- Sidebar List -->
-        <div class="mograph-sidebar initial-hidden">
-            <div class="sidebar-header">FILMS &amp; DOCS</div>
-            <div class="sidebar-list">
-                <!-- Project 0 -->
-                <div class="sidebar-item active interactable" data-video-id="ExDcXOzvRME" data-title="PALAZZO TASCA DE LEVA"
-                    data-desc="Real Estate">
-                    <div class="sidebar-thumb">
-                        <img src="https://img.youtube.com/vi/ExDcXOzvRME/mqdefault.jpg" alt="PALAZZO TASCA DE LEVA">
-                    </div>
-                    <div class="sidebar-info">
-                        <div class="sidebar-title">PALAZZO TASCA DE LEVA</div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="sidebar-item interactable" data-video-id="n80N5bePRo0" data-title="KARIBU"
-                    data-desc="Short Documentary">
-                    <div class="sidebar-thumb">
-                        <img src="https://img.youtube.com/vi/n80N5bePRo0/mqdefault.jpg" alt="Karibu">
-                    </div>
-                    <div class="sidebar-info">
-                        <div class="sidebar-title">KARIBU</div>
-                    </div>
-                </div>
-                
-                <!-- Project 1 -->
-                <div class="sidebar-item interactable" data-video-id="-GnccaetHos" data-title="LA CORSA CONTINUA"
-                    data-desc="Reportage">
-                    <div class="sidebar-thumb">
-                        <img src="https://img.youtube.com/vi/-GnccaetHos/mqdefault.jpg" alt="La corsa continua">
-                    </div>
-                    <div class="sidebar-info">
-                        <div class="sidebar-title">LA CORSA CONTINUA</div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="sidebar-item interactable" data-video-id="fV7X00xupuw" data-title="PIQUED JACKS"
-                    data-desc="Interview at TEDxLungarnoMediceo 2023">
-                    <div class="sidebar-thumb">
-                        <img src="https://img.youtube.com/vi/fV7X00xupuw/mqdefault.jpg" alt="Piqued Jacks">
-                    </div>
-                    <div class="sidebar-info">
-                        <div class="sidebar-title">PIQUED JACKS</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- SECTION 2: SOCIAL & REELS (CONTINUES BELOW) -->
     <div class="social-stories-container initial-hidden" id="social">
 
         <!-- Section Intro -->
         <div class="social-section-title-wrap">
-            <span class="social-section-kicker">SECTION II</span>
+            <span class="social-section-kicker">SECTION I</span>
             <h2 class="social-section-headline">SOCIAL &amp; REELS</h2>
         </div>
 
@@ -113,7 +46,6 @@
                         <img src="../media/wa-200days-cover.webp" class="reel-cover" alt="200 Days To Go">
                         <div class="reel-overlay">
                             <span class="play-prompt">WATCH REEL</span>
-                            <div class="reel-badge">FEATURED</div>
                             <p class="reel-title">200 DAYS TO GO</p>
                         </div>
                     </div>
@@ -132,20 +64,19 @@
                     </p>
 
                     <div class="featured-social-actions">
-                        <button class="social-play-btn interactable" onclick="document.querySelector('.featured-reel-box .reel-card').click()">
+                        <button class="social-play-btn interactable" onclick="this.closest('.featured-social-card').querySelector('.featured-reel-box .reel-card').click()">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             WATCH REEL
                         </button>
                         <a href="https://www.instagram.com/reel/DVGqZi-DIvM/" target="_blank" rel="noopener" class="social-external-link interactable">
-                            OPEN ON INSTAGRAM ↗
+                            OPEN ON INSTAGRAM
                         </a>
                     </div>
                 </div>
             </div>
-        </div>
 
         <!-- CAROUSEL 1: AEON AGON (14 EPISODI) -->
-        <div class="social-carousel-section">
+        <div class="social-carousel-section" style="margin-top: 40px; margin-bottom: 0;">
             <div class="carousel-section-header">
                 <div class="carousel-header-left">
                     <h3 class="carousel-section-title">AEON AGON · ARG QUEST</h3>
@@ -311,6 +242,7 @@
                 </div>
             </div>
         </div>
+        </div>
 
         <!-- CAROUSEL 2: LA CORSA CONTINUA (5 POST SOCIAL) -->
         <div class="social-carousel-section">
@@ -390,164 +322,199 @@
             </div>
         </div>
 
-        <!-- CAROUSEL 3: FIM (13 POSTS) -->
-        <div class="social-carousel-section">
-            <div class="carousel-section-header">
-                <div class="carousel-header-left">
-                    <h3 class="carousel-section-title">FIM · FEDERAZIONE ITALIANA MOTONAUTICA</h3>
-                    <span class="carousel-section-subtitle">OFFICIAL SOCIAL REELS &amp; STORIES</span>
-                </div>
-                <div class="carousel-nav-arrows">
-                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, -1)" aria-label="Previous">‹</button>
-                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, 1)" aria-label="Next">›</button>
-                </div>
-            </div>
-
-            <div class="gallery-wrapper">
-                <div class="gallery-row social-carousel-row" id="fim-carousel">
-                    <!-- Reel 1 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DgKDtFVhxe8/embed">
+        <!-- FEATURED: FIM (FEDERAZIONE ITALIANA MOTONAUTICA) -->
+        <div class="featured-social-section">
+            <div class="featured-social-card">
+                <div class="featured-reel-box">
+                    <div class="reel-card interactable" data-reel-url="https://www.instagram.com/p/DgKDtFVhxe8/embed">
                         <img src="../media/fim-1.webp" class="reel-cover" alt="Season Recap">
                         <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 01</span>
+                            <span class="play-prompt">WATCH REEL</span>
                             <p class="reel-title">Season Recap · Diventa Pilota</p>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Reel 2 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DgFi-lNggvk/embed">
-                        <img src="../media/fim-2.webp" class="reel-cover" alt="One Green Class">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 02</span>
-                            <p class="reel-title">One Green Class · Sostenibilità</p>
-                        </div>
+                <div class="featured-social-info">
+                    <div class="client" style="margin-left: 0; color: #B180FF; letter-spacing: 0.15em; font-size: 0.85em; font-weight: 500;">
+                        FEDERAZIONE ITALIANA MOTONAUTICA
                     </div>
 
-                    <!-- Reel 3 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcyneEBErRA/embed">
-                        <img src="../media/fim-3.webp" class="reel-cover" alt="Francesco Troglio">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 03</span>
-                            <p class="reel-title">Francesco Troglio · OSY 400</p>
-                        </div>
-                    </div>
+                    <h2 class="featured-social-title">SEASON RECAP<br>DIVENTA PILOTA</h2>
 
-                    <!-- Reel 4 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De_gfU9E-E9/embed">
-                        <img src="../media/fim-4.webp" class="reel-cover" alt="La Calma Prima Della Tempesta">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 04</span>
-                            <p class="reel-title">La Calma Prima Della Tempesta</p>
-                        </div>
-                    </div>
+                    <p class="featured-social-desc">
+                        Official social reels &amp; stories produced for Federazione Italiana Motonautica. 
+                        High-energy race coverage, athlete spotlights, and championship highlights.
+                    </p>
 
-                    <!-- Reel 5 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcgOKTBCFsD/embed">
-                        <img src="../media/fim-5.webp" class="reel-cover" alt="In Acqua">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 05</span>
-                            <p class="reel-title">In Acqua · Campionato Mondiale</p>
-                        </div>
+                    <div class="featured-social-actions">
+                        <button class="social-play-btn interactable" onclick="this.closest('.featured-social-card').querySelector('.featured-reel-box .reel-card').click()">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            WATCH REEL
+                        </button>
+                        <a href="https://www.instagram.com/p/DgKDtFVhxe8/" target="_blank" rel="noopener" class="social-external-link interactable">
+                            OPEN ON INSTAGRAM
+                        </a>
                     </div>
+                </div>
+            </div>
 
-                    <!-- Reel 6 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DfFDKpwE3UI/embed">
-                        <img src="../media/fim-6.webp" class="reel-cover" alt="Laura Manfredini">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 06</span>
-                            <p class="reel-title">Laura Manfredini · Passione &amp; Gara</p>
-                        </div>
+            <!-- CAROUSEL 3: FIM -->
+            <div class="social-carousel-section" style="margin-top: 40px; margin-bottom: 0;">
+                <div class="carousel-section-header">
+                    <div class="carousel-header-left">
+                        <h3 class="carousel-section-title">FIM · FEDERAZIONE ITALIANA MOTONAUTICA</h3>
+                        <span class="carousel-section-subtitle">OFFICIAL SOCIAL REELS &amp; STORIES</span>
                     </div>
-
-                    <!-- Reel 7 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De9scBWiT67/embed">
-                        <img src="../media/fim-7.webp" class="reel-cover" alt="Lorenzo Tanda">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 07</span>
-                            <p class="reel-title">Lorenzo Tanda · Motosurf</p>
-                        </div>
+                    <div class="carousel-nav-arrows">
+                        <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, -1)" aria-label="Previous">‹</button>
+                        <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, 1)" aria-label="Next">›</button>
                     </div>
+                </div>
 
-                    <!-- Reel 8 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcdbTDFkTam/embed">
-                        <img src="../media/fim-8.webp" class="reel-cover" alt="Ogni Campione">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 08</span>
-                            <p class="reel-title">Ogni Campione · Da Giovani a Piloti</p>
+                <div class="gallery-wrapper">
+                    <div class="gallery-row social-carousel-row" id="fim-carousel">
+                        <!-- Reel 2 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DgFi-lNggvk/embed">
+                            <img src="../media/fim-2.webp" class="reel-cover" alt="One Green Class">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 02</span>
+                                <p class="reel-title">One Green Class · Sostenibilità</p>
+                            </div>
                         </div>
+
+                        <!-- Reel 3 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcyneEBErRA/embed">
+                            <img src="../media/fim-3.webp" class="reel-cover" alt="Francesco Troglio">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 03</span>
+                                <p class="reel-title">Francesco Troglio · OSY 400</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 4 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De_gfU9E-E9/embed">
+                            <img src="../media/fim-4.webp" class="reel-cover" alt="La Calma Prima Della Tempesta">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 04</span>
+                                <p class="reel-title">La Calma Prima Della Tempesta</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 5 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcgOKTBCFsD/embed">
+                            <img src="../media/fim-5.webp" class="reel-cover" alt="In Acqua">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 05</span>
+                                <p class="reel-title">In Acqua · Campionato Mondiale</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 7 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De9scBWiT67/embed">
+                            <img src="../media/fim-7.webp" class="reel-cover" alt="Lorenzo Tanda">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 07</span>
+                                <p class="reel-title">Lorenzo Tanda · Motosurf</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 13 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DbLFBpUAE_z/embed">
+                            <img src="../media/fim-13.webp" class="reel-cover" alt="Motosurf & Nuove Promesse">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 13</span>
+                                <p class="reel-title">Motosurf · Nuove Promesse</p>
+                            </div>
+                        </div>
+
+                        <!-- Link to Official Instagram Profile -->
+                        <a href="https://www.instagram.com/fedmotonautica/" target="_blank" rel="noopener noreferrer" class="case-study-card interactable">
+                            <div class="case-study-inner">
+                                <span class="case-study-subtitle">FEDERAZIONE ITALIANA MOTONAUTICA</span>
+                                <span class="case-study-title">@FEDMOTONAUTICA</span>
+                                <p class="case-study-desc">Discover more official races, championships &amp; behind the scenes.</p>
+                                <span class="case-study-cta">VISIT INSTAGRAM ↗</span>
+                            </div>
+                        </a>
                     </div>
-
-                    <!-- Reel 9 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De1VRQVEtW0/embed">
-                        <img src="../media/fim-9.webp" class="reel-cover" alt="Nicole Cadei & Aurora Filiberti">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 09</span>
-                            <p class="reel-title">Nicole Cadei &amp; Aurora Filiberti</p>
-                        </div>
-                    </div>
-
-                    <!-- Reel 10 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DewIMvvCqsC/embed">
-                        <img src="../media/fim-10.webp" class="reel-cover" alt="Dennis Scarpi & Lorenzo Prosperi">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 10</span>
-                            <p class="reel-title">Dennis Scarpi &amp; Lorenzo Prosperi</p>
-                        </div>
-                    </div>
-
-                    <!-- Reel 11 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/Ded4TVbjJxc/embed">
-                        <img src="../media/fim-11.webp" class="reel-cover" alt="Formula Junior Élite">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 11</span>
-                            <p class="reel-title">Formula Junior Élite</p>
-                        </div>
-                    </div>
-
-                    <!-- Reel 12 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/Dd-7LUTDMLK/embed">
-                        <img src="../media/fim-12.webp" class="reel-cover" alt="Campionato Moto d'Acqua">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 12</span>
-                            <p class="reel-title">Campionato Moto d'Acqua</p>
-                        </div>
-                    </div>
-
-                    <!-- Reel 13 -->
-                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DbLFBpUAE_z/embed">
-                        <img src="../media/fim-13.webp" class="reel-cover" alt="Motosurf & Nuove Promesse">
-                        <div class="reel-overlay">
-                            <span class="play-prompt">WATCH</span>
-                            <span class="ep-badge">REEL 13</span>
-                            <p class="reel-title">Motosurf · Nuove Promesse</p>
-                        </div>
-                    </div>
-
-                    <!-- Link to Official Instagram Profile -->
-                    <a href="https://www.instagram.com/fedmotonautica/" target="_blank" rel="noopener noreferrer" class="case-study-card interactable">
-                        <div class="case-study-inner">
-                            <span class="case-study-subtitle">FEDERAZIONE ITALIANA MOTONAUTICA</span>
-                            <span class="case-study-title">@FEDMOTONAUTICA</span>
-                            <p class="case-study-desc">Discover more official races, championships &amp; behind the scenes.</p>
-                            <span class="case-study-cta">VISIT INSTAGRAM ↗</span>
-                        </div>
-                    </a>
                 </div>
             </div>
         </div>
 
+    </div>
+
+    <!-- SECTION 1: FILMS & DOCS (MAIN PLAYER & SIDEBAR) -->
+    <div class="mograph-container" id="films">
+        <!-- Main Player -->
+        <div class="mograph-main initial-hidden">
+            <div class="main-player-wrapper">
+                <div class="hover-video">
+                    <iframe id="main-video-frame" src="https://www.youtube.com/embed/ExDcXOzvRME"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="main-video-info">
+                <h2 id="main-video-title" class="mograph-title">PALAZZO TASCA DE LEVA</h2>
+                <p id="main-video-desc" class="mograph-desc">Real Estate</p>
+            </div>
+        </div>
+
+        <!-- Sidebar List -->
+        <div class="mograph-sidebar initial-hidden">
+            <div class="sidebar-header">FILMS &amp; DOCS</div>
+            <div class="sidebar-list">
+                <!-- Project 0 -->
+                <div class="sidebar-item active interactable" data-video-id="ExDcXOzvRME" data-title="PALAZZO TASCA DE LEVA"
+                    data-desc="Real Estate">
+                    <div class="sidebar-thumb">
+                        <img src="https://img.youtube.com/vi/ExDcXOzvRME/mqdefault.jpg" alt="PALAZZO TASCA DE LEVA">
+                    </div>
+                    <div class="sidebar-info">
+                        <div class="sidebar-title">PALAZZO TASCA DE LEVA</div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="sidebar-item interactable" data-video-id="n80N5bePRo0" data-title="KARIBU"
+                    data-desc="Short Documentary">
+                    <div class="sidebar-thumb">
+                        <img src="https://img.youtube.com/vi/n80N5bePRo0/mqdefault.jpg" alt="Karibu">
+                    </div>
+                    <div class="sidebar-info">
+                        <div class="sidebar-title">KARIBU</div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="sidebar-item interactable" data-video-id="fV7X00xupuw" data-title="PIQUED JACKS"
+                    data-desc="Interview at TEDxLungarnoMediceo 2023">
+                    <div class="sidebar-thumb">
+                        <img src="https://img.youtube.com/vi/fV7X00xupuw/mqdefault.jpg" alt="Piqued Jacks">
+                    </div>
+                    <div class="sidebar-info">
+                        <div class="sidebar-title">PIQUED JACKS</div>
+                    </div>
+                </div>
+
+                <!-- Project 1 -->
+                <div class="sidebar-item interactable" data-video-id="-GnccaetHos" data-title="LA CORSA CONTINUA"
+                    data-desc="Reportage">
+                    <div class="sidebar-thumb">
+                        <img src="https://img.youtube.com/vi/-GnccaetHos/mqdefault.jpg" alt="La corsa continua">
+                    </div>
+                    <div class="sidebar-info">
+                        <div class="sidebar-title">LA CORSA CONTINUA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- RIGHT MENU PANEL -->

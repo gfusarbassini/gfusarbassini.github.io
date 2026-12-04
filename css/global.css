@@ -2146,18 +2146,26 @@ a:visited {
 }
 
 .social-external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
   font-family: 'Outfit', sans-serif;
+  font-weight: 600;
   font-size: 0.85em;
+  letter-spacing: 0.06em;
   color: rgba(255, 255, 255, 0.65);
   text-decoration: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  padding-bottom: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 11px 24px;
+  cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .social-external-link:hover {
   color: #B180FF;
   border-color: #B180FF;
+  transform: translateY(-2px);
 }
 
 /* Carousel Section */
