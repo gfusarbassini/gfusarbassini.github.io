@@ -2062,6 +2062,7 @@ a:visited {
 
 .featured-social-card {
   display: flex;
+  flex-wrap: wrap;
   gap: 50px;
   align-items: center;
   background: radial-gradient(circle at 10% 20%, rgba(177, 128, 255, 0.08) 0%, rgba(10, 10, 10, 0.95) 100%);
@@ -2070,6 +2071,15 @@ a:visited {
   position: relative;
   overflow: hidden;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.featured-social-card .social-carousel-section {
+  flex: 1 1 100%;
+  width: 100%;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .featured-social-card::after {
