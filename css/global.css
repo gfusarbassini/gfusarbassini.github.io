@@ -2013,13 +2013,20 @@ a:visited {
   height: auto !important;
   min-height: 0 !important;
   margin-bottom: 30px;
+  padding-top: 20px !important;
   padding-bottom: 0;
 }
 
 .social-stories-container {
   width: 100%;
   margin-top: 0;
-  padding: 150px 150px 60px 30px;
+  padding: 150px 150px 20px 30px;
+  box-sizing: border-box;
+}
+
+.films-section-header {
+  width: 100%;
+  padding: 0 150px 0 30px;
   box-sizing: border-box;
 }
 
@@ -2346,8 +2353,12 @@ a:visited {
   }
 
   .social-stories-container {
-    padding: 130px 20px 60px;
+    padding: 130px 20px 20px;
     margin-top: 0;
+  }
+
+  .films-section-header {
+    padding: 0 20px;
   }
 
   .social-section-headline {
