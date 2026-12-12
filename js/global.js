@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const baseDepth = isRepoFolder ? 2 : 1;
     let prefix = '../'.repeat(Math.max(0, depth - baseDepth));
 
-    const items = ["BIO", "WORKS", "SHORT FORM", "LONG FORM", "MOGRAPH", "WEBSITES", "RENDERS", "PHOTOGRAPHY"];
+    const items = ["BIO", "WORKS", "SHORT FORM", "LONG FORM", "MOGRAPH", "PHOTOGRAPHY", "WEBSITES", "RENDERS"];
 
     let menuHTML = `<div class="menu">`;
     items.forEach((item, index) => {
