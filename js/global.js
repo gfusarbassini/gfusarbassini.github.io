@@ -31,12 +31,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const baseDepth = isRepoFolder ? 2 : 1;
     let prefix = '../'.repeat(Math.max(0, depth - baseDepth));
 
-    const items = ["BIO", "WORKS", "MOGRAPH", "WEBSITES", "RENDERS", "PHOTOGRAPHY", "STORIES"];
+    const items = ["BIO", "WORKS", "SHORT FORM", "LONG FORM", "MOGRAPH", "WEBSITES", "RENDERS", "PHOTOGRAPHY"];
 
     let menuHTML = `<div class="menu">`;
     items.forEach((item, index) => {
       // Link alla cartella (index) senza .html
-      const link = `${prefix}${item.toLowerCase()}/`;
+      const slug = item.toLowerCase().replace(/\s+/g, '-');
+      const link = `${prefix}${slug}/`;
       menuHTML += `<a href="${link}" class="menu-item nav-item interactable">${item}</a>`;
       if (index < items.length - 1) menuHTML += `<br>`;
     });

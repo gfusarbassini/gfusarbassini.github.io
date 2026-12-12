@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Short Form - Gabriele Fusar Bassini</title>
+    <link rel="icon" type="image/webp" href="../media/ball-icon.webp">
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <a href="../" class="breadcrumb-link interactable">gabrielefusarbassini</a><span
+            class="breadcrumb-active">/short-form</span>
+    </div>
+
+    <!-- HEADER WITH QUICK NAV PILLS -->
+    <div class="container">
+        <div class="works-wrapper" style="width: 100%;">
+            <div class="header initial-hidden" id="main-header">
+                <span>SHORT FORM</span>
+                
+                <div class="burger" id="burger"><span></span><span></span><span></span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: SOCIAL & REELS (CONTINUES BELOW) -->
+    <div class="social-stories-container initial-hidden" id="social">
+
+        <!-- FEATURED: 200 DAYS TO GO (World Athletics Ultimate Championship) -->
+        <div class="featured-social-section">
+            <div class="featured-social-card">
+                <div class="featured-reel-box">
+                    <div class="reel-card interactable" data-reel-url="https://www.instagram.com/reel/DVGqZi-DIvM/embed">
+                        <img src="../media/wa-200days-cover.webp" class="reel-cover" alt="200 Days To Go">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH REEL</span>
+                            <p class="reel-title">200 DAYS TO GO</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-social-info">
+                    <div class="client" style="margin-left: 0; color: #B180FF; letter-spacing: 0.15em; font-size: 0.85em; font-weight: 500;">
+                        WORLD ATHLETICS
+                    </div>
+
+                    <h2 class="featured-social-title">THE ULTIMATE IS COMING<br>200 DAYS TO GO</h2>
+
+                    <p class="featured-social-desc">
+                        Official social campaign teaser produced for the inaugural World Athletics Ultimate Championship. 
+                        Dynamic pacing, rhythmic motion design and sound-synced kinetic typography.
+                    </p>
+
+                    <div class="featured-social-actions">
+                        <button class="social-play-btn interactable" onclick="this.closest('.featured-social-card').querySelector('.featured-reel-box .reel-card').click()">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            WATCH REEL
+                        </button>
+                        <a href="https://www.instagram.com/reel/DVGqZi-DIvM/" target="_blank" rel="noopener" class="social-external-link interactable">
+                            OPEN ON INSTAGRAM
+                        </a>
+                    </div>
+                </div>
+        <!-- CAROUSEL 1: AEON AGON (14 EPISODI) -->
+        <div class="social-carousel-section" style="margin-top: 40px; margin-bottom: 0;">
+            <div class="carousel-section-header">
+                <div class="carousel-header-left">
+                    <h3 class="carousel-section-title">AEON AGON · ARG QUEST</h3>
+                    <span class="carousel-section-subtitle">14-EPISODE INTERACTIVE SOCIAL CAMPAIGN</span>
+                </div>
+                <div class="carousel-nav-arrows">
+                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, -1)" aria-label="Previous">‹</button>
+                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, 1)" aria-label="Next">›</button>
+                </div>
+            </div>
+
+            <div class="gallery-wrapper">
+                <div class="gallery-row social-carousel-row" id="aeonagon-carousel">
+                    <!-- Episode 1 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFC4IZbN1sG/embed">
+                        <img src="../media/aeonagon-ep-1.webp" class="reel-cover" alt="Episode 1">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 01</span>
+                            <p class="reel-title">What If?</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 2 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFC8wUVsdzC/embed">
+                        <img src="../media/aeonagon-ep-2.webp" class="reel-cover" alt="Episode 2">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 02</span>
+                            <p class="reel-title">Göteborg 🇸🇪</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 3 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFFc0XCtt4d/embed">
+                        <img src="../media/aeonagon-ep-3.webp" class="reel-cover" alt="Episode 3">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 03</span>
+                            <p class="reel-title">I am Agon</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 4 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFFdoxAN04n/embed">
+                        <img src="../media/aeonagon-ep-4.webp" class="reel-cover" alt="Episode 4">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 04</span>
+                            <p class="reel-title">Beijing 🇨🇳</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 5 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFIBonUNQ15/embed">
+                        <img src="../media/aeonagon-ep-5.webp" class="reel-cover" alt="Episode 5">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 05</span>
+                            <p class="reel-title">The Archive</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 6 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFICVOTNO6G/embed">
+                        <img src="../media/aeonagon-ep-6.webp" class="reel-cover" alt="Episode 6">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 06</span>
+                            <p class="reel-title">Cities 🌃</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 7 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFKmhi5CJAd/embed">
+                        <img src="../media/aeonagon-ep-7.webp" class="reel-cover" alt="Episode 7">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 07</span>
+                            <p class="reel-title">Time Travel ⏳</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 8 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFKnCWjKVm7/embed">
+                        <img src="../media/aeonagon-ep-8.webp" class="reel-cover" alt="Episode 8">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 08</span>
+                            <p class="reel-title">From the Past 🕰️</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 9 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFNLSSxK3XJ/embed">
+                        <img src="../media/aeonagon-ep-9.webp" class="reel-cover" alt="Episode 9">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 09</span>
+                            <p class="reel-title">A Better Look 👀</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 10 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFNL1COteZM/embed">
+                        <img src="../media/aeonagon-ep-10.webp" class="reel-cover" alt="Episode 10">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 10</span>
+                            <p class="reel-title">Interference ⚡</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 11 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFNMZhUMRgI/embed">
+                        <img src="../media/aeonagon-ep-11.webp" class="reel-cover" alt="Episode 11">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 11</span>
+                            <p class="reel-title">The Code 🔢</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 12 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFPwHN4gvdy/embed">
+                        <img src="../media/aeonagon-ep-12.webp" class="reel-cover" alt="Episode 12">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 12</span>
+                            <p class="reel-title">The Signal 📡</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 13 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DFSU2Z1BglT/embed">
+                        <img src="../media/aeonagon-ep-13.webp" class="reel-cover" alt="Episode 13">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 13</span>
+                            <p class="reel-title">Last Code 🗝️</p>
+                        </div>
+                    </div>
+
+                    <!-- Episode 14 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/reel/DFU5wRqPoWL/embed">
+                        <img src="../media/aeonagon-ep-14.webp" class="reel-cover" alt="Episode 14">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">EPISODE 14 · FINALE</span>
+                            <p class="reel-title">The Solution 🌌</p>
+                        </div>
+                    </div>
+
+                    <!-- Full Case Study Link Card -->
+                    <a href="../works/aeon-agon/" class="case-study-card interactable">
+                        <div class="case-study-inner">
+                            <span class="case-study-subtitle">WORLD ATHLETICS</span>
+                            <span class="case-study-title">FULL CASE STUDY</span>
+                            <p class="case-study-desc">Explore the ARG concept, branding, custom website & mechanics.</p>
+                            <span class="case-study-cta">EXPLORE ↗</span>
+                        </div>
+                    </a>
+                </div>
+                </div>
+        </div>
+        </div>
+
+        <!-- FEATURED: FIM (FEDERAZIONE ITALIANA MOTONAUTICA) -->
+        <div class="featured-social-section">
+            <div class="featured-social-card">
+                <div class="featured-reel-box">
+                    <div class="reel-card interactable" data-reel-url="https://www.instagram.com/p/DgKDtFVhxe8/embed">
+                        <img src="../media/fim-1.webp" class="reel-cover" alt="Season Recap">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH REEL</span>
+                            <p class="reel-title">Season Recap · Diventa Pilota</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-social-info">
+                    <div class="client" style="margin-left: 0; color: #B180FF; letter-spacing: 0.15em; font-size: 0.85em; font-weight: 500;">
+                        FEDERAZIONE ITALIANA MOTONAUTICA
+                    </div>
+
+                    <h2 class="featured-social-title">SEASON RECAP<br>DIVENTA PILOTA</h2>
+
+                    <p class="featured-social-desc">
+                        Official social reels &amp; stories produced for Federazione Italiana Motonautica. 
+                        High-energy race coverage, athlete spotlights, and championship highlights.
+                    </p>
+
+                    <div class="featured-social-actions">
+                        <button class="social-play-btn interactable" onclick="this.closest('.featured-social-card').querySelector('.featured-reel-box .reel-card').click()">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            WATCH REEL
+                        </button>
+                        <a href="https://www.instagram.com/p/DgKDtFVhxe8/" target="_blank" rel="noopener" class="social-external-link interactable">
+                            OPEN ON INSTAGRAM
+                        </a>
+                    </div>
+                </div>
+            <!-- CAROUSEL 3: FIM -->
+            <div class="social-carousel-section" style="margin-top: 40px; margin-bottom: 0;">
+                <div class="carousel-section-header">
+                    <div class="carousel-header-left">
+                        <h3 class="carousel-section-title">FIM · FEDERAZIONE ITALIANA MOTONAUTICA</h3>
+                        <span class="carousel-section-subtitle">OFFICIAL SOCIAL REELS &amp; STORIES</span>
+                    </div>
+                    <div class="carousel-nav-arrows">
+                        <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, -1)" aria-label="Previous">‹</button>
+                        <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, 1)" aria-label="Next">›</button>
+                    </div>
+                </div>
+
+                <div class="gallery-wrapper">
+                    <div class="gallery-row social-carousel-row" id="fim-carousel">
+                        <!-- Reel 2 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DgFi-lNggvk/embed">
+                            <img src="../media/fim-2.webp" class="reel-cover" alt="One Green Class">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 02</span>
+                                <p class="reel-title">One Green Class · Sostenibilità</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 3 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcyneEBErRA/embed">
+                            <img src="../media/fim-3.webp" class="reel-cover" alt="Francesco Troglio">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 03</span>
+                                <p class="reel-title">Francesco Troglio · OSY 400</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 4 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De_gfU9E-E9/embed">
+                            <img src="../media/fim-4.webp" class="reel-cover" alt="La Calma Prima Della Tempesta">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 04</span>
+                                <p class="reel-title">La Calma Prima Della Tempesta</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 5 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DcgOKTBCFsD/embed">
+                            <img src="../media/fim-5.webp" class="reel-cover" alt="In Acqua">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 05</span>
+                                <p class="reel-title">In Acqua · Campionato Mondiale</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 7 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/De9scBWiT67/embed">
+                            <img src="../media/fim-7.webp" class="reel-cover" alt="Lorenzo Tanda">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 07</span>
+                                <p class="reel-title">Lorenzo Tanda · Motosurf</p>
+                            </div>
+                        </div>
+
+                        <!-- Reel 13 -->
+                        <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DbLFBpUAE_z/embed">
+                            <img src="../media/fim-13.webp" class="reel-cover" alt="Motosurf & Nuove Promesse">
+                            <div class="reel-overlay">
+                                <span class="play-prompt">WATCH</span>
+                                <span class="ep-badge">REEL 13</span>
+                                <p class="reel-title">Motosurf · Nuove Promesse</p>
+                            </div>
+                        </div>
+
+                        <!-- Link to Official Instagram Profile -->
+                        <a href="https://www.instagram.com/fedmotonautica/" target="_blank" rel="noopener noreferrer" class="case-study-card interactable">
+                            <div class="case-study-inner">
+                                <span class="case-study-subtitle">FEDERAZIONE ITALIANA MOTONAUTICA</span>
+                                <span class="case-study-title">@FEDMOTONAUTICA</span>
+                                <p class="case-study-desc">Discover more official races, championships &amp; behind the scenes.</p>
+                                <span class="case-study-cta">VISIT INSTAGRAM ↗</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- CAROUSEL 2: LA CORSA CONTINUA (5 POST SOCIAL) -->
+        <div class="social-carousel-section">
+            <div class="carousel-section-header">
+                <div class="carousel-header-left">
+                    <h3 class="carousel-section-title">LA CORSA CONTINUA · SOCIAL SERIES</h3>
+                    <span class="carousel-section-subtitle">DOCUMENTARY COMPANION CLIPS & MOMENTS</span>
+                </div>
+                <div class="carousel-nav-arrows">
+                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, -1)" aria-label="Previous">‹</button>
+                    <button class="carousel-arrow-btn interactable" onclick="scrollCarousel(this, 1)" aria-label="Next">›</button>
+                </div>
+            </div>
+
+            <div class="gallery-wrapper">
+                <div class="gallery-row social-carousel-row" id="corsa-carousel">
+                    <!-- Cut 1 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DOrJCEVDexa/embed">
+                        <img src="../media/corsa-continua-1.webp" class="reel-cover" alt="Part 1">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">SOCIAL CUT 01</span>
+                            <p class="reel-title">The Journey</p>
+                        </div>
+                    </div>
+
+                    <!-- Cut 2 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DO6YFFyjZHT/embed">
+                        <img src="../media/corsa-continua-2.webp" class="reel-cover" alt="Part 2">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">SOCIAL CUT 02</span>
+                            <p class="reel-title">The Preparation</p>
+                        </div>
+                    </div>
+
+                    <!-- Cut 3 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DPOIMNmDe1_/embed">
+                        <img src="../media/corsa-continua-3.webp" class="reel-cover" alt="Part 3">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">SOCIAL CUT 03</span>
+                            <p class="reel-title">Race Day</p>
+                        </div>
+                    </div>
+
+                    <!-- Cut 4 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DPehaIXDTdn/embed">
+                        <img src="../media/corsa-continua-4.webp" class="reel-cover" alt="Part 4">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">SOCIAL CUT 04</span>
+                            <p class="reel-title">Beyond The Limit</p>
+                        </div>
+                    </div>
+
+                    <!-- Cut 5 -->
+                    <div class="reel-card interactable social-card-item" data-reel-url="https://www.instagram.com/p/DQWpgCMjc4m/embed">
+                        <img src="../media/corsa-continua-5.webp" class="reel-cover" alt="Part 5">
+                        <div class="reel-overlay">
+                            <span class="play-prompt">WATCH</span>
+                            <span class="ep-badge">SOCIAL CUT 05</span>
+                            <p class="reel-title">The Heritage</p>
+                        </div>
+                    </div>
+
+                    <!-- Switch to Doc Card -->
+                    <a href="../long-form/" class="case-study-card interactable">
+                        <div class="case-study-inner">
+                            <span class="case-study-subtitle">REPORTAGE</span>
+                            <span class="case-study-title">FULL DOCUMENTARY</span>
+                            <p class="case-study-desc">Watch the complete short film in Films & Docs above.</p>
+                            <span class="case-study-cta">WATCH FILM ↑</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- RIGHT MENU PANEL -->
+    <div class="right-menu-panel" id="menu-container"></div>
+
+    <!-- REEL MODAL -->
+    <div id="reelModal" class="modal">
+        <button id="reelModalClose" class="interactable">✕</button>
+        <button id="reelPrevBtn" class="modal-nav interactable">‹</button>
+        <button id="reelNextBtn" class="modal-nav interactable">›</button>
+        <div class="reel-embed-container">
+            <iframe id="reelFrame" src="" frameborder="0" scrolling="auto" allowtransparency="true"></iframe>
+        </div>
+    </div>
+
+    <script>
+        
+
+        // === CAROUSEL SCROLLER HELPER ===
+        window.scrollCarousel = (btn, dir) => {
+            const section = btn.closest('.social-carousel-section');
+            if (section) {
+                const row = section.querySelector('.gallery-row');
+                if (row) {
+                    row.scrollBy({ left: dir * 420, behavior: 'smooth' });
+                }
+            }
+        };
+
+        // === FILMS & DOCS SIDEBAR LOGIC ===
+        document.addEventListener('DOMContentLoaded', () => {
+            const sidebarItems = document.querySelectorAll('.sidebar-item');
+            const mainVideo = document.getElementById('main-video-frame');
+            const mainTitle = document.getElementById('main-video-title');
+            const mainDesc = document.getElementById('main-video-desc');
+
+            sidebarItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    sidebarItems.forEach(i => i.classList.remove('active'));
+                    item.classList.add('active');
+
+                    const videoId = item.getAttribute('data-video-id');
+                    const title = item.getAttribute('data-title');
+                    const desc = item.getAttribute('data-desc');
+
+                    mainVideo.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+                    mainTitle.innerText = title;
+                    mainDesc.innerText = desc;
+
+                    if (window.innerWidth <= 1024) {
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="../js/global.js"></script>
+</body>
+
+</html>
