@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FIM - Federazione Italiana Motonautica</title>
+  <link rel="icon" type="image/webp" href="../../media/ball-icon.webp">
+  <link rel="stylesheet" href="../../css/global.css">
+</head>
+
+<body>
+  <div class="custom-cursor"></div>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <a href="../.." class="breadcrumb-link interactable">gabrielefusarbassini</a><a href="../"
+      class="breadcrumb-link interactable">/works</a><span class="breadcrumb-active">/fim</span>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <div class="left">
+      <div class="header initial-hidden" id="main-header">
+        <span>FIM</span>
+        <img src="../../media/ball.webp" alt="logo" class="logo">
+        <span class="client">FEDERAZIONE ITALIANA MOTONAUTICA</span>
+        <div class="burger" id="burger"><span></span><span></span><span></span></div>
+      </div>
+      <div class="page-content">
+        <div class="tags initial-hidden">
+          <div class="tag interactable">Social Media</div>
+          <div class="tag interactable">Video Editing</div>
+          <div class="tag interactable">Graphic Design</div>
+          <div class="tag interactable">Live Shooting</div>
+        </div>
+
+        <div class="img-block interactable initial-hidden">
+          <div class="reel-card interactable" data-reel-url="https://www.instagram.com/p/DgKDtFVhxe8/embed" style="width: 100%; max-width: 360px; margin: 0 auto;">
+            <img src="../../media/fim-1.webp" class="reel-cover" alt="Season Recap · Diventa Pilota">
+            <div class="reel-overlay">
+              <span class="play-prompt">WATCH REEL</span>
+              <p class="reel-title">Season Recap · Diventa Pilota</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="middle">
+      <div class="idea-header-group initial-hidden">
+        <div class="header" style="margin:0"><span>THE IDEA</span></div>
+      </div>
+      <div class="page-content-middle">
+        <div class="text-block initial-hidden">
+          FIM is a growing CONI federation. In 2026, it entrusted AIM Group International with its rebranding and social media activity, consisting of reel production and graphic design to raise awareness and promote this adrenaline-filled sport full of opportunities. I took part in the live shoots, edited the videos, and created several posts featuring the pilots.
+        </div>
+
+        <div class="gallery-wrapper initial-hidden" style="margin-top: 24px;">
+          <div class="gallery-row idea-gallery" style="display: grid; grid-template-columns: 1fr; gap: 20px;">
+            <div class="img-block interactable">
+              <img src="../../media/fim-case-moto-dacqua.webp" alt="Moto d'acqua" style="width: 100%; height: auto; display: block;">
+            </div>
+            <div class="img-block interactable">
+              <img src="../../media/fim-case-motosurf.webp" alt="Motosurf" style="width: 100%; height: auto; display: block;">
+            </div>
+            <div class="img-block interactable">
+              <img src="../../media/fim-case-offshore.webp" alt="Offshore" style="width: 100%; height: auto; display: block;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT MENU PANEL -->
+  <div class="right-menu-panel" id="menu-container"></div>
+
+  <!-- REEL MODAL -->
+  <div id="reelModal" class="modal">
+    <button id="reelModalClose" class="interactable">✕</button>
+    <button id="reelPrevBtn" class="modal-nav interactable">‹</button>
+    <button id="reelNextBtn" class="modal-nav interactable">›</button>
+    <div class="reel-embed-container">
+      <iframe id="reelFrame" src="" frameborder="0" scrolling="auto" allowtransparency="true"></iframe>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="../../js/global.js"></script>
+</body>
+
+</html>
