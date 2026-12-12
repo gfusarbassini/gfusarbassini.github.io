@@ -2191,7 +2191,6 @@ a:visited {
 .social-external-link:hover {
   color: #B180FF;
   border-color: #B180FF;
-  transform: translateY(-2px);
 }
 
 /* Carousel Section */
