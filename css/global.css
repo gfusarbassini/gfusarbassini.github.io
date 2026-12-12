@@ -159,7 +159,7 @@ body.no-scroll {
   display: flex;
   align-items: center;
   font-family: 'Six Caps', sans-serif;
-  font-size: 5em;
+  font-size: calc(5em - 3px);
   flex-wrap: wrap;
   margin: 0 0 16px;
   position: absolute;
@@ -176,7 +176,7 @@ body.no-scroll {
 .section-header {
   display: flex;
   align-items: center;
-  font-size: 5em;
+  font-size: calc(5em - 3px);
   flex-wrap: wrap;
   margin: 0 0 16px;
   position: relative;
@@ -228,7 +228,7 @@ body.no-scroll {
    ============================================ */
 .container {
   display: flex;
-  padding: 12px 20px 20px;
+  padding: 4px 20px 20px;
   flex: 1;
 }
 
@@ -991,13 +991,13 @@ body.no-scroll {
   width: 18%;
   background: black;
   z-index: 10001;
-  padding: 56px 20px 0;
+  padding: 48px 20px 0;
   height: 100vh;
 }
 
 .menu {
   font-family: 'Six Caps', sans-serif;
-  font-size: 5em;
+  font-size: calc(5em - 3px);
   line-height: 1.2;
 }
 
